@@ -9,7 +9,7 @@ design, password handling done right, REST API design, automation scripting,
 testing, and large-language-model integration — in one self-contained,
 runnable project.
 
-[![CI](https://github.com/jc-mcghee/secure-vault-api/actions/workflows/ci.yml/badge.svg)](https://github.com/jc-mcghee/secure-vault-api/actions)
+[![CI](https://github.com/3nc0d3d-AWS/secure-vault-api/actions/workflows/ci.yml/badge.svg)](https://github.com/3nc0d3d-AWS/secure-vault-api/actions)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -40,7 +40,7 @@ runnable project.
 ## Quick start
 
 ```bash
-git clone https://github.com/jc-mcghee/secure-vault-api.git
+git clone https://github.com/3nc0d3d-AWS/secure-vault-api.git
 cd secure-vault-api
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
